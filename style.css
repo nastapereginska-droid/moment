@@ -1,4 +1,4 @@
-[14.12.2026 13:35] 𝒩𝒶𝓈𝓉𝒾𝒶: @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
 :root {
 --bg-cream: #F5EFE8;
 --card-beige: #EAE0D5;
@@ -9,6 +9,7 @@
 --text-muted: #5C4B40;
 --border-soft: rgba(43, 27, 18, 0.25);
 }
+/* GENERAL */
 {
 box-sizing: border-box;
 margin: 0;
@@ -239,9 +240,8 @@ max-width: 480px;
 /* MENU */
 .menu {
 background: #EAE0D5;
-}
-.
-[14.12.2026 13:35] 𝒩𝒶𝓈𝓉𝒾𝒶: section-head {
+[15.12.2026 0:41] 𝒩𝒶𝓈𝓉𝒾𝒶: }
+.section-head {
 display: flex;
 align-items: flex-end;
 justify-content: space-between;
@@ -502,7 +502,7 @@ min-height: 70px;
 font-size: 22px;
 }
 .
-[14.12.2026 13:35] 𝒩𝒶𝓈𝓉𝒾𝒶: header-inner > .btn {
+[15.12.2026 0:41] 𝒩𝒶𝓈𝓉𝒾𝒶: header-inner > .btn {
 font-size: 10px;
 padding: 9px 12px;
 }
