@@ -1,0 +1,115 @@
+
+document.addEventListener("DOMContentLoaded", () => {
+  const header = document.querySelector(".header");
+  const nav = document.querySelector(".nav");
+
+  // Mobile menu
+  if (header && nav) {
+    const menuButton = document.createElement("button");
+    menuButton.className = "menu-toggle";
+    menuButton.type = "button";
+    menuButton.textContent = "☰";
+    menuButton.setAttribute("aria-label", "Відкрити меню");
+    menuButton.setAttribute("aria-expanded", "false");
+
+    header.insertBefore(menuButton, nav);
+
+    const mobileStyles = document.createElement("style");
+    mobileStyles.textContent = `
+      .menu-toggle {
+        display: none;
+        background: transparent;
+        border: 1px solid rgba(255,255,255,.6);
+        color: white;
+        border-radius: 8px;
+        padding: 7px 12px;
+        font-size: 22px;
+        cursor: pointer;
+      }
+
+      @media (max-width: 900px) {
+        .header { position: relative; }
+        .menu-toggle { display: block; }
+        .header .nav {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          padding: 20px;
+          background: #2B1B12;
+          flex-direction: column;
+          gap: 18px;
+          z-index: 10;
+        }
+        .header .nav.active { display: flex; }
+      }
+    `;
+    document.head.appendChild(mobileStyles);
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("active");
+      menuButton.textContent = isOpen ? "×" : "☰";
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+      menuButton.setAttribute(
+        "aria-label",
+        isOpen ? "Закрити меню" : "Відкрити меню"
+      );
+    });
+
+    nav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("active");
+        menuButton.textContent = "☰";
+        menuButton.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+
+  // Smooth appearance of sections
+  const revealElements = document.querySelectorAll(
+    ".about, .menu, .benefits, .contacts, .features-wrapper"
+  );
+
+  const reducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  if ("IntersectionObserver" in window && !reducedMotion) {
+    const revealStyles = document.createElement("style");
+    revealStyles.textContent = `
+      .reveal {
+        opacity: 0;
+        transform: translateY(25px);
+        transition: opacity .7s ease, transform .7s ease;
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    `;
+    document.head.appendChild(revealStyles);
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealElements.forEach(element => {
+      element.classList.add("reveal");
+      observer.observe(element);
+    });
+  }
+
+  // Automatic footer year
+  const footerCopy = document.querySelector(".footer-copy");
+
+  if (footerCopy) {
+    footerCopy.textContent =
+      `©${new Date().getFullYear()} Moments. Всі права захищені`;
+  }
+});
