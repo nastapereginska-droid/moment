@@ -1,3 +1,7 @@
+// Always start from the top unless the link has an #anchor
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+if (!location.hash) window.scrollTo(0, 0);
+
 document.addEventListener("DOMContentLoaded", () => {
   const header = document.querySelector(".site-header");
   const nav = document.querySelector("#nav");
