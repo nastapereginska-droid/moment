@@ -1,374 +1,159 @@
 <!DOCTYPE html>
-
 <html lang="uk">
-
 <head>
-
   <meta charset="UTF-8">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>MOMENTS — Coffee • Mood • You</title>
-
+  <meta name="claude:search" content="Односторінковий сайт кав'ярні Moments: головний екран з айс-латте, блок про кав'ярню, меню з чотирма напоями, переваги та контакти. Теплі бежеві та кавові кольори, заокруглені картки, декор із гіпсофіли. Схожий на лендінг кафе чи кав'ярні.">
+  <meta name="description" content="MOMENTS — затишна кав'ярня. Авторські напої, свіжа випічка та місце для особливих моментів.">
+  <link rel="icon" href="logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>document.documentElement.className+=" js"</script>
   <link rel="stylesheet" href="style.css">
-
 </head>
-
 <body>
+<div class="progress" aria-hidden="true"></div>
 
-<header class="site-header">
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"><img src="background.png" alt=""></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand"><img src="logo.png" alt=""><span>MOMENTS</span></a>
+      <nav class="nav" id="nav" aria-label="Головне меню">
+        <a href="#benefits">Переваги</a>
+        <a href="#about">Про нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+      <a href="#contacts" class="btn btn-outline btn-sm header-btn">Замовити столик</a>
+      <button class="menu-toggle" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
+  </header>
 
-  <div class="header-inner">
-
-    <a href="#top" class="logo">MOMENTS</a>
-
-    <nav class="nav">
-
-      <a href="#top">Головна</a>
-
-      <a href="#menu">Меню</a>
-
-      <a href="#about">Про нас</a>
-
-      <a href="#benefits">Переваги</a>
-
-      <a href="#contacts">Контакти</a>
-
-    </nav>
-
-    <a href="#contacts" class="btn">Забронювати столик</a>
-
+  <div class="container hero-body">
+    <div class="hero-content">
+      <span class="kicker">coffe shop</span>
+      <h1 class="hero-title">Moments<img class="sparks" src="icon1.png" alt=""></h1>
+      <p class="hero-text">Місце, де смак кави<br>створює особливі моменти <span class="heart-inline" aria-hidden="true">♡</span></p>
+      <a href="#menu" class="btn btn-pill">Переглянути меню <span class="arrow" aria-hidden="true">⟶</span></a>
+    </div>
   </div>
 
-</header>
+  <div class="container">
+    <ul class="strip">
+      <li><img src="icon%203.png" alt=""><span>Авторські<br>напої</span></li>
+      <li><img src="icon.png" alt=""><span>Свіжа випічка</span></li>
+      <li><img src="heart.png" alt=""><span>Затишна<br>атмосфера</span></li>
+      <li><img src="stars.png" alt=""><span>Ідеальне місце<br>для тебе</span></li>
+    </ul>
+  </div>
+</section>
 
 <main>
-
-<section class="hero" id="top">
-
-  <div class="hero-inner">
-
-    <div class="hero-content">
-
-      <p class="hero-subtitle">COFFEE • MOOD • YOU</p>
-
-      <h1>Твій момент.<br>Твоя кава.</h1>
-
-      <p>Місце, де кожна чашка створює особливий настрій.</p>
-
-      <a href="#menu" class="btn">Переглянути меню</a>
-
-    </div>
-
-    <div class="hero-media">
-
-      <img src="Wbackground.png" alt="Кава в кафе Moments">
-
-    </div>
-
-  </div>
-
-  <div class="hero-strip">
-
-    <span>Смачна кава</span>
-
-    <span>Затишна атмосфера</span>
-
-    <span>Свіжі десерти</span>
-
-    <span>Твій особливий момент</span>
-
-  </div>
-
-</section>
-
+<!-- ABOUT -->
 <section class="section about" id="about">
-
-  <div class="section-inner">
-
-    <div class="about-grid">
-
-      <div class="about-media">
-
-        <img src="cafe.png" alt="Інтер'єр кафе Moments">
-
-      </div>
-
-      <div class="about-text">
-
-        <p class="section-label">OUR STORY</p>
-
-        <h2>Більше, ніж кава</h2>
-
-        <p>
-
-          MOMENTS — це простір для маленьких радощів,
-
-          теплих зустрічей і особливих моментів.
-
-          Ми створили місце, де можна насолодитися
-
-          улюбленою кавою, відпочити та побути собою.
-
-        </p>
-
-        <a href="#contacts" class="btn">Знайти нас</a>
-
-      </div>
-
+  <div class="container about-grid">
+    <div class="about-media"><img src="cafe.png" alt="Інтер'єр кав'ярні Moments"></div>
+    <div class="about-text">
+      <span class="kicker kicker-dark">coffe shop</span>
+      <h2>Більше, ніж кава</h2>
+      <p><span class="cinzel">Moments</span>- це кав'ярня де народжується приємні спогади. Тут ти можеш відпочити, попрацювати, зустрітися з друзями або просто насолодитися улюбленим напоєм.</p>
+      <a href="#benefits" class="btn btn-accent">Дізнатися більше <span class="arrow" aria-hidden="true">⟶</span></a>
     </div>
-
+    <img class="decor decor-about" src="Flowers.png" alt="">
   </div>
-
 </section>
 
-<section class="section menu-section" id="menu">
-
-  <div class="section-inner">
-
-    <div class="section-head">
-
-      <p class="section-label">OUR MENU</p>
-
-      <h2>Обери свій настрій</h2>
-
-      <p>Улюблені смаки для твого особливого моменту.</p>
-
+<!-- MENU -->
+<section class="section menu" id="menu">
+  <div class="container">
+    <div class="menu-head">
+      <div>
+        <span class="kicker kicker-dark">Menu</span>
+        <h2>Смак, який надихає</h2>
+      </div>
+      <a href="#menu" class="btn btn-outline-dark btn-sm">Переглянути все меню</a>
     </div>
-
     <div class="menu-grid">
-
-      <article class="menu-card">
-
-        <img src="capuchino.png" alt="Капучино">
-
-        <div class="menu-card-body">
-
-          <h3>Капучино</h3>
-
-          <p>Ніжна молочна пінка та насичений еспресо.</p>
-
-          <span>120 грн</span>
-
-        </div>
-
-      </article>
-
-      <article class="menu-card">
-
-        <img src="Matcha.png" alt="Матча">
-
-        <div class="menu-card-body">
-
-          <h3>Матча</h3>
-
-          <p>М'який смак японського зеленого чаю.</p>
-
-          <span>140 грн</span>
-
-        </div>
-
-      </article>
-
-      <article class="menu-card">
-
-        <img src="Americano.png" alt="Американо">
-
-        <div class="menu-card-body">
-
-          <h3>Американо</h3>
-
-          <p>Класична кава з виразним ароматом.</p>
-
-          <span>110 грн</span>
-
-        </div>
-
-      </article>
-
-      <article class="menu-card">
-
-        <img src="U%20late.png" alt="Лате">
-
-        <div class="menu-card-body">
-
-          <h3>Лате</h3>
-
-          <p>Ніжне поєднання еспресо та молока.</p>
-
-          <span>130 грн</span>
-
-        </div>
-
-      </article>
-
+      <article class="menu-card"><img src="capuchino.png" alt="Капучино"><div class="menu-label"><h3>Капучино</h3><p>120 грн</p></div></article>
+      <article class="menu-card"><img src="Matcha.png" alt="Матча лате"><div class="menu-label"><h3>Матча лате</h3><p>140 грн</p></div></article>
+      <article class="menu-card"><img src="Americano.png" alt="Айс Американо"><div class="menu-label"><h3>Айс Американо</h3><p>110 грн</p></div></article>
+      <article class="menu-card"><img src="late.png" alt="Ванільний Латте"><div class="menu-label"><h3>Ванільний Латте</h3><p>130 грн</p></div></article>
     </div>
-
   </div>
-
 </section>
 
-<section class="section benefits-section" id="benefits">
-
-  <div class="section-inner">
-
-    <div class="section-head">
-
-      <p class="section-label">WHY MOMENTS</p>
-
-      <h2>Чому саме ми?</h2>
-
-      <p>Ми створюємо атмосферу, до якої хочеться повертатися.</p>
-
+<!-- BENEFITS -->
+<section class="section benefits" id="benefits">
+  <div class="container benefits-grid">
+    <div class="benefits-text">
+      <span class="kicker kicker-dark">Benefits</span>
+      <h2>Чому варто<br>завітати в<br><span class="cinzel">Moments</span>?</h2>
+      <p>Кожна деталь нашої кав'ярні створена для того, щоб ваші буденні миті ставали особливими.</p>
+      <a href="#about" class="btn btn-outline-dark btn-more">Дізнатись більше про нас <span class="arrow" aria-hidden="true">⟶</span></a>
     </div>
-
-    <div class="benefits-grid">
-
-      <div class="benefit-box">
-
-        <img src="Flowers.png" alt="Квіти в кафе">
-[15.12.2026 0:55] 𝒩𝒶𝓈𝓉𝒾𝒶: <div class="benefit-space-body">
-
-          <h4>Особлива атмосфера</h4>
-
-          <p>Затишок у кожній деталі.</p>
-
-        </div>
-
+    <div class="collage">
+      <div class="c-coffee">
+        <img src="coffe.png" alt="Бариста наливає молоко в каву">
+        <span class="pill">100% Арабіка| Свіжий ростер</span>
       </div>
-
-      <div class="benefit-box">
-
-        <img src="cafe2.png" alt="Інтер'єр кафе">
-
-        <div class="benefit-space-body">
-
-          <h4>Комфортний простір</h4>
-
-          <p>Місце для зустрічей і відпочинку.</p>
-
-        </div>
-
+      <div class="c-bakery">
+        <img src="icon%205.png" alt="">
+        <h4>Свіжа випічка</h4>
+        <p>Хрусткі круасани та авторські десерти прямо з печі</p>
       </div>
-
-      <div class="benefit-box">
-
-        <img src="cafe3.png" alt="Кавова атмосфера">
-
-        <div class="benefit-space-body">
-
-          <h4>Якісна кава</h4>
-
-          <p>Улюблені напої для кожного дня.</p>
-
-        </div>
-
+      <div class="c-space">
+        <img src="cafe2.png" alt="Зал кав'ярні">
+        <div class="c-space-text"><strong>Простір для моментів</strong><span>Комфортні зони, швидкий WI-FI, розетки та затишок</span></div>
       </div>
-
-      <div class="benefit-box">
-
-        <div class="benefit-space-body">
-
-          <h4>Твій момент</h4>
-
-          <p>Маленька пауза серед великого міста.</p>
-
-        </div>
-
-      </div>
-
+      <img class="decor d1" src="flowers2.png" alt="">
+      <img class="decor d2" src="flowers3.png" alt="">
+      <img class="decor d3" src="flowers1.png" alt="">
     </div>
-
   </div>
-
 </section>
 
+<!-- CONTACTS -->
 <section class="section contacts" id="contacts">
-
-  <div class="section-inner">
-
-    <div class="contacts-grid">
-
-      <div class="contact-info">
-
-        <p class="section-label">COME VISIT US</p>
-
-        <h2>Завітай до нас</h2>
-
-        <h3>Адреса</h3>
-
-        <p>Львів, Україна</p>
-
-        <h3>Графік роботи</h3>
-
-        <p>Щодня: 8:00–21:00</p>
-
-        <h3>Телефон</h3>
-
-        <p>+380 (99) 321-46-99</p>
-
-        <h3>Ми в соцмережах</h3>
-
-        <div class="social-links">
-
-          <a href="#">Instagram</a>
-
-          <a href="#">Facebook</a>
-
-          <a href="#">Telegram</a>
-
-        </div>
-
+  <div class="container contacts-grid">
+    <div class="contact-info">
+      <span class="kicker kicker-dark">Why us</span>
+      <h2>Завітайте до нас</h2>
+      <div class="info-card"><img src="adress.png" alt=""><div><small>Адреса</small><b>вул. Хрещатик, 15 , Київ</b></div></div>
+      <div class="info-card"><img src="time.png" alt=""><div><small>Години роботи</small><b>Щодня: 8:00– 21:00</b></div></div>
+      <div class="info-card"><img src="contact.png" alt=""><div><small>Телефон</small><b><a href="tel:+380931234567">+380 (93) 123 45 67</a></b></div></div>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"></a>
+        <a href="#" aria-label="Facebook"></a>
+        <a href="#" aria-label="Telegram"></a>
+        <span>Ми в соцмережах</span>
       </div>
-
-      <div class="contact-media">
-
-        <img src="cafe3.png" alt="Кафе Moments">
-
-      </div>
-
     </div>
-
+    <div class="contact-media"><img src="flowers%20(1).png" alt="Інтер'єр кав'ярні"></div>
   </div>
-
 </section>
-
 </main>
 
-<footer class="site-footer">
-
-  <div class="footer-top">
-
-    <a href="#top" class="logo">MOMENTS</a>
-
-    <nav class="nav">
-
-      <a href="#top">Головна</a>
-
-      <a href="#menu">Меню</a>
-
-      <a href="#about">Про нас</a>
-
-      <a href="#benefits">Переваги</a>
-
-      <a href="#contacts">Контакти</a>
-
-    </nav>
-
-    <a href="#contacts" class="btn">Забронювати столик</a>
-
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <a href="#top" class="footer-logo"><img src="moments.png" alt="Moments — Coffee • Mood • You"></a>
+      <nav class="footer-nav" aria-label="Меню в футері">
+        <a href="#top">Головна</a>
+        <a href="#menu">Меню</a>
+        <a href="#about">Про нас</a>
+        <a href="#benefits">Переваги</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+      <a href="#contacts" class="btn-footer">Забронювати столик</a>
+    </div>
+    <p class="footer-copy">©2026 Moments. Всі права захищені.</p>
   </div>
-
-  <p class="footer-copy">© 2026 Moments. Всі права захищені.</p>
-
 </footer>
 
+<script src="script.js"></script>
 </body>
-
 </html>
